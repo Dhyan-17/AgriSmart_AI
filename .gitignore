@@ -1,0 +1,60 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+
+# Python bytecode and caches
+__pycache__/
+*.py[codz]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Temporary files and logs
+tmp/
+*.tmp
+*.log
+pip-log.txt
+temp/
+cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Node.js (if applicable)
+node_modules/
+
+# Testing and debugging
+*.bak
+*.swp
+*.swo
+
+# Local configuration
+local_settings.py
+config.local.py
